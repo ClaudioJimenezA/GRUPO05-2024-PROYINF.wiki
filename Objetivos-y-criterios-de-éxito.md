@@ -6,6 +6,6 @@
 
 ##Criterios de éxito
 
-*Aquí van los criterios de éxito
-*Aquí van los criterios de éxito
-*Aquí van los criterios de éxito
+* Aquí van los criterios de éxito
+* Aquí van los criterios de éxito
+* Aquí van los criterios de éxito
