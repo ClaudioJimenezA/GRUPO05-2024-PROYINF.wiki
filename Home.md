@@ -2,5 +2,7 @@
 
 Los elementos trabajados son los siguientes:
 
+* [Objetivos y criterios de éxito](objetivos-y-criterios-de-exito)
+
 * [Diagrama de contexto](diagrama-de-contexto)
 
