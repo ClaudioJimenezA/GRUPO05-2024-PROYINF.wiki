@@ -17,3 +17,8 @@ Según el cliente, los actores relevantes se pueden clasificar de la siguiente m
 * Profesionales de los servicios del Minagri(FIA,Inia,Ciren,Conaf,Odepa,Infor,Sag,Indap),Corfo,Min.Ciencias,Universidades,Empresas Consultoras.
 * El Ministerio de Agricultura 
 
+## Diagrama de contexto
+Aquí va el diagrama de contexto
+![Diagrama de contexto drawio](https://github.com/user-attachments/assets/d1fb25f1-ba09-4a2d-b403-1f2bdf83e280)
+
+
