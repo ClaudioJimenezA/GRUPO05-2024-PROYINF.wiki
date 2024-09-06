@@ -5,10 +5,9 @@
 * Operan a través de fondos concursables, hacen giras nacionales.
 * Tienen un portal llamado Observatorio para la Innovación Agraria y una Biblioteca Digital.
 * Financia proyectos relacionados al mercado agrícola y agroindustrial.
-* El cliente hace consultoría y boletines de innovación en el área agrícola. Los boletines los manejan por medio de una biblioteca digital.
-* En base a distintos parámetros como el clima(templado,desértico) la temperatura (frio,lluvioso),
-* En lo que se refiere a nuestro proyecto, el principal foco de la actividad de nuestro cliente es que este se encarga de la elaboración de reportes, informes y libros.
+* El cliente realizan consultoría y elaboran  boletines de innovación,reportes, panoramas(informes cientificos) y libros en el área agrícola, que son  manejados por medio de una biblioteca digital. La elaboración de estos informes es el principal foco de nuestro proyecto.
 * Para la elaboración de los informes cuentan con una plataforma y donde suben los boletines
+*  Los informes se elaboran y se separan en la plataforma base a distintos parámetros como el clima(templado,desértico) la temperatura (frio,lluvioso).
 * Cuenta con 3 células de desarrollo de equipos de 4 personas conformadas por agrónomos forestales y/o ambientales
 * Deberiamos enfocarnos en por lo menos 10 fuentes de información al inicio. 
 * El almacenamiento de la información les resulta barato, lo caro es el procesamiento.
