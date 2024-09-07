@@ -53,7 +53,7 @@ Realizan distintos folletos, libros, informes Realizan vigilancia agraria de alr
 ## **Actores Externos (Énfasis aquí)**
 * Usuarios:de la Información generada en Plataforma Y en el Proceso De Vigilancia(Boletines,Estudios y Panoramas)
 * Profesionales de los servicios del Minagri(FIA,Inia,Ciren,Conaf,Odepa,Infor,Sag,Indap),Corfo,Min.Ciencias,Universidades,Empresas Consultoras.
-* Quienes intervienen en la elaboración de los boletines y panoramas actualmente 
+## Quienes intervienen en la elaboración de los boletines y panoramas actualmente 
 * Primero suele llegar un oficio por parte del Ministerio de Agricultura, en el cual se indica la temática del boletín o el panorama.
 * Los informes son tanto periódicos como esporádicos. 
 * Luego la Dirección Ejecutiva acota la temática del oficio ministerial a algo más concentro para que los Bibliotecólogos puedan empezar a buscar información. ejemplo: el caso de las inundaciones, que puede ser acotado a inundaciones costeras si es que el ejecutivo entiende el contexto del informe.
