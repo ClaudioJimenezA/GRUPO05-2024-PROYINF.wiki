@@ -1,3 +1,4 @@
 
 * Aquí va el modelo de dominio.
-![modelo de dominio](https://github.com/user-attachments/assets/391f6cac-6f5e-4dcd-ad44-fb88a917fcd7)
+
+![Modelo de domino drawio](https://github.com/user-attachments/assets/ab5fbe67-7c7e-4905-90d0-8c92cedce56f)
