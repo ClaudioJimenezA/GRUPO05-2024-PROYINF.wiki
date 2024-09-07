@@ -19,6 +19,6 @@ Según el cliente, los actores relevantes se pueden clasificar de la siguiente m
 
 ## Diagrama de contexto
 Aquí va el diagrama de contexto
-![Diagrama de contexto drawio](https://github.com/user-attachments/assets/d1fb25f1-ba09-4a2d-b403-1f2bdf83e280)
+![Diagrama de contexto drawio(1)](https://github.com/user-attachments/assets/985355be-1a23-4514-b206-e8c2f8daf444)
 
 
