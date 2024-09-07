@@ -18,7 +18,6 @@ Según el cliente, los actores relevantes se pueden clasificar de la siguiente m
 * El Ministerio de Agricultura 
 
 ## Diagrama de contexto
-Aquí va el diagrama de contexto
 ![Diagrama de contexto drawio(1)](https://github.com/user-attachments/assets/985355be-1a23-4514-b206-e8c2f8daf444)
 
 
