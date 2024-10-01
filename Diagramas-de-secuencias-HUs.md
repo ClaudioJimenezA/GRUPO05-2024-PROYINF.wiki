@@ -1,4 +1,5 @@
 # Diagrama secuencia HU1
+![Diagrama de secuencias HU3 drawio](https://github.com/user-attachments/assets/4282de68-52b5-46d8-8977-5b6198945fd4)
 
 # Diagrama secuencia HU2
 
