@@ -2,7 +2,8 @@
 
 # Diagrama secuencia HU2
 
-![Diagrama de secuencias HU2 drawio](https://github.com/user-attachments/assets/433914c8-7f99-4aab-977c-e02196dd5c32)
+![Diagrama de secuencias HU2 drawio(1)](https://github.com/user-attachments/assets/8d335835-fe41-4539-a710-980018399e37)
+
 
 
 
