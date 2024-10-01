@@ -7,3 +7,5 @@
 
 
 # Diagrama secuencia HU3
+
+![Diagrama de secuencias HU1 drawio](https://github.com/user-attachments/assets/fefff5e2-91e2-47b7-a73f-9fc3eaf95df5)
