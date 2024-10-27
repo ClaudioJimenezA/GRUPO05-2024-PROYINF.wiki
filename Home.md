@@ -10,4 +10,4 @@ Los elementos trabajados son los siguientes:
 
 * [Modelo de dominio](modelo-de-dominio)
 
-*[README - Hito Nª3](readme-hito-N3) 
+* [README - Hito Nª3](readme-hito-N3) 
