@@ -1,7 +1,9 @@
 ## Django Forms API
 
     ### Uso:
+
         * En el formulario HTML de la vista entrada_texto, se utilizó un formulario simple que envía datos al backend mediante un método POST. Aunque no se usaron formularios generados con django.forms, se aplicaron las validaciones de Django en el servidor para procesar los datos enviados por los usuarios.
+
     ### Propósito:
         * Validar entradas del usuario.
         * Procesar datos enviados desde el front.
@@ -9,11 +11,14 @@
 ## 2. Django Views API
 
     ### Uso:
+
        * Se implementaron vistas de tipo función para gestionar las interacciones entre el usuario y el backend. Estas vistas incluyeron la lógica para:
            * Renderizar las plantillas (entrada_texto.html, resultados.html).
            *  Manejar el procesamiento del texto enviado desde el formulario.
            * Generar y retornar los archivos LaTeX y PDF.
+
     ### Vistas utilizadas:
+
       *  entrada_texto: Punto de partida de la aplicación, mostrando el formulario.
       *  procesar_texto: Maneja los datos enviados por el formulario y genera los archivos LaTeX y PDF.
       *  resultados: Muestra el contenido procesado y los enlaces de descarga.
@@ -21,5 +26,6 @@
 ## 3. Django Templating Engine API
 
     ### Uso:
+
        * Se utilizó para generar las páginas HTML dinámicamente desde el backend.
        * Variables pasadas desde las vistas (titulo, fecha, contenido, etc.) fueron renderizadas en las plantillas mediante sintaxis de Django
