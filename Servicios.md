@@ -37,3 +37,11 @@
 
 ### Uso
 * Manejo de archivos multimedia generados dinámicamente (como LaTeX y PDF).
+## 6. Django URL Dispatcher API
+
+### Uso
+
+* Para definir y enrutar las URLs de la aplicación:
+* entrada_texto/: Página de ingreso de texto.
+*  procesar_texto/: Procesa los datos enviados.
+*  resultados/: Muestra el resultado del procesamiento.
