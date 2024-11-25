@@ -28,3 +28,4 @@
 ### Uso
 * Se utilizó para generar las páginas HTML dinámicamente desde el backend.
 * Variables pasadas desde las vistas (titulo, fecha, contenido, etc.) fueron renderizadas en las plantillas mediante sintaxis de Django
+* Archivos estáticos (CSS, Bootstrap) fueron cargados con {% load static %} y rutas definidas en settings.py.
