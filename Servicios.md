@@ -49,3 +49,18 @@
 
 ### Uso
 * Implementada mediante el middleware predeterminado de Django para proteger los formularios en el frontend. Esto evita ataques de falsificación de solicitudes en el procesamiento de formularios.
+## 8. Django Subprocess API (Integración Externa)
+
+### Uso
+* Aunque no es una API directa de Django, se utilizó en combinación con la lógica de vistas para ejecutar el comando pdflatex desde el backend.
+* Esta integración permitió generar archivos PDF desde LaTeX como parte del flujo de la aplicación.
+## 9. Django Debugging Tools
+
+### Uso
+* Durante el desarrollo, se aprovechó la consola interactiva y el servidor de desarrollo (python manage.py runserver) para depurar errores relacionados con rutas, archivos y plantillas.
+## 10. API REST (HTTP GET, POST)
+
+* Aunque no implementaste APIs REST directamente, la comunicación entre el frontend y el backend ocurre a través de solicitudes HTTP usando los métodos GET y POST:
+
+* POST: Enviado desde el formulario para procesar datos en la vista procesar_texto.
+* GET: Utilizado por las vistas para devolver las páginas HTML (entrada_texto.html, resultados.html) y los enlaces de descarga.
