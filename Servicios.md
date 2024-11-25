@@ -29,3 +29,11 @@
 * Se utilizó para generar las páginas HTML dinámicamente desde el backend.
 * Variables pasadas desde las vistas (titulo, fecha, contenido, etc.) fueron renderizadas en las plantillas mediante sintaxis de Django
 * Archivos estáticos (CSS, Bootstrap) fueron cargados con {% load static %} y rutas definidas en settings.py.
+## 4. Django Static Files API
+
+### Uso
+* Para servir archivos estáticos como hojas de estilo (CSS) y scripts (JavaScript) en las vistas HTML.
+## 5. Django Media Files API
+
+### Uso
+* Manejo de archivos multimedia generados dinámicamente (como LaTeX y PDF).
