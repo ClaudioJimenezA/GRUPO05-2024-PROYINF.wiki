@@ -45,3 +45,7 @@
 * entrada_texto/: Página de ingreso de texto.
 *  procesar_texto/: Procesa los datos enviados.
 *  resultados/: Muestra el resultado del procesamiento.
+## 7. Django CSRF API
+
+### Uso
+* Implementada mediante el middleware predeterminado de Django para proteger los formularios en el frontend. Esto evita ataques de falsificación de solicitudes en el procesamiento de formularios.
