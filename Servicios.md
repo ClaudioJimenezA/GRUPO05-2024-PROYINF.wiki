@@ -1,6 +1,6 @@
 ## Django Forms API
 
-    ## Uso
+    ### Uso
 
         * En el formulario HTML de la vista entrada_texto, se utilizó un formulario simple que envía datos al backend mediante un método POST. Aunque no se usaron formularios generados con django.forms, se aplicaron las validaciones de Django en el servidor para procesar los datos enviados por los usuarios.
 
