@@ -4,12 +4,20 @@
 * Un sistema para resumir noticias y texto para la elaboración de boletines
 * Un sistema de clasificacion e ingreso de fuentes de información
 * Un aplicacion para la clasificación de PDFs para que sea mas fácil buscar y descargarlos.
-### Historia de usuario Nº2
-* Como miembro de la UPP, yo quiero filtrar las fuentes de información en base a uno de los ejes temáticos (cambio climático,alimentación sostenible y recursos hídricos) de VIGIFIA, para así consultar las fuentes mas relevantes para nuestros usuarios finales
 
-### Criterios de éxito Nº2
+Historia de usuario
 
-Dado un miembro de la UPP, cuando ingrese una entrada de texto e indique ciertos filtros para una búsqueda en el sistema, entonces el sistema debe mostrar las fuentes y que cumple con esos criterios de búsqueda y la ubicación (paginas web o archivos) de estas si es que existen.
+Criterio de éxitos
+
+### HistoriaS de usuario
+* 1) Como miembro de la UPP, yo quiero filtrar las fuentes de información en base a uno de los ejes temáticos (cambio climático,alimentación sostenible y recursos hídricos) de VIGIFIA, para así consultar las fuentes mas relevantes para nuestros usuarios finales
+
+* 3) Como profesional agrícola, quiero poder acceder a boletines y panoramas de la plataforma VIGIFIA, filtrados por la ubicación geográfica,eje temático,fecha,etc; para obtener información relevante a mi área de trabajo y tomar decisiones informadas.
+
+### Criterios de éxito
+
+* 1) Dado un miembro de la UPP, cuando ingrese una entrada de texto e indique ciertos filtros para una búsqueda en el sistema, entonces el sistema debe mostrar las fuentes y que cumple con esos criterios de búsqueda y la ubicación (paginas web o archivos) de estas si es que existen.
+* 3) dado un profesional agrícola usuario de la página VIGIFIA, cuando este busque algún boletín y/o panorama según algún criterio como la ubicación geográfica,eje temático, fecha,etc,entonces deben aparecer en la pagina solo aquellos archivos que cumplen que los criterios de búsqueda del usuario
 ## Trazabilidad
 
 * La aplicación plantillas, que se encarga de resumir el texto de noticias y para la elaboración de boletines se relaciona con la historia de usuario Nº2, relacionada con los bibliotecologos/as 
