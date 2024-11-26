@@ -9,4 +9,14 @@
 * La aplicación plantillas, que se encarga de resumir el texto de noticias y para la elaboración de boletines se relaciona con la historia de usuario Nº2, relacionada con los bibliotecologos/as 
 * La aplicacion gestor_pdfs, se encarga de clasificar los PDFs en etiquetas para que sea mas facil de buscar para los usuarios externos a FIA, por lo que se asocia la historia de usuario Nº3
 * Por ultimo, la aplicación buscador_fuentes, que se encarga de almacenar fuentes y clasificarlas con etiquetas, permite identificar las fuentes mas relevantes segun los ejes tematicos de FIA que son la Alimentacion Sostenible, los Recursos Hidricos y el Cambio Climatico. Esta aplicación se asocia a la historia de usuario Nº1 sobre los miembros de la Unidad de Programas y Proyectos
-## Resultados Objetivos
+### Objetivos proyecto
+
+* generar una aplicación que sean capaz de indicar que fuentes son las de mayor interés,siguiendo patrones de mercado, antes de elaborar los boletines e informes.
+* automatizar el proceso de generación de boletines y panoramas en base a plantillas generadas por el usuario.
+* Integrar nuestra solución a la infraestructura del portal web de nuestro cliente por medio de un servidor, un balanceador de carga y una base de datos
+
+### Criterios de éxito objetivos
+
+*  Reducir los tiempos de generación de boletines y panoramas de FIA a un mes en vez de 3 meses.
+* Entregar una plataforma o aplicación web estable que cumpla con los requerimientos de nuestro usuario.
+* Que nuestra solución sea capaz de generar un informe o panorama en base al contenido de una fuente y que cumpla con un formato basado en plantillas según el tipo de documento que generemos.
